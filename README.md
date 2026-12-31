@@ -33,8 +33,8 @@
 <details name="top5" open>
 <summary><b>Songs</b></summary>
 <ol>
-<li><a href="https://open.spotify.com/track/0w5DKGccxr2uWY3pFbVeUS">White Ceiling</a> · Parannoul</li>
 <li><a href="https://open.spotify.com/track/3kUWZiVYJ4YQOl0u7Y1Og8">カワキヲアメク</a> · 美波</li>
+<li><a href="https://open.spotify.com/track/0w5DKGccxr2uWY3pFbVeUS">White Ceiling</a> · Parannoul</li>
 <li><a href="https://open.spotify.com/track/1rN9QoVxw5U7TJkyaUR8C1">unravel</a> · TK from Ling tosite sigure</li>
 <li><a href="https://open.spotify.com/track/5oHRV3crb1PygfVoexvnBH">Maiden055</a> · Moe Transit Authority</li>
 <li><a href="https://open.spotify.com/track/5NfPjjpfNsodIepI8NpKKR">Kyouran Hey Kids!!</a> · THE ORAL CIGARETTES</li>
@@ -64,7 +64,7 @@
 <p><b>Current Main Playlist:</b></p>
 <!-- playlist:start (rewritten daily, don't edit by hand) -->
 <p>
-<a href="https://open.spotify.com/playlist/5z3KzRfz3LZKy6RUKmjjsF"><img src="https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84c5af21f1cd56b00e48753c1a" width="72" align="middle" alt="chill XIX playlist cover"></a>
+<a href="https://open.spotify.com/playlist/5z3KzRfz3LZKy6RUKmjjsF"><img src="https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84c5af21f1cd56b00e48753c1a" width="72" align="middle" alt="chill XIX playlist cover"></a>
 &nbsp;<a href="https://open.spotify.com/playlist/5z3KzRfz3LZKy6RUKmjjsF"><b>chill XIX</b></a>
 </p>
 <!-- playlist:end -->
