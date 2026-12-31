@@ -1,0 +1,39 @@
+name: Daily update
+
+on:
+  schedule:
+    - cron: '17 9 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: daily
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+      - name: Redraw the contribution graph
+        run: node scripts/update-graph.mjs
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      # Each update still runs and saves if the other one fails.
+      - name: Update Spotify
+        if: ${{ !cancelled() }}
+        run: node scripts/update-spotify.mjs
+        env:
+          SPOTIFY_CLIENT_ID: ${{ secrets.SPOTIFY_CLIENT_ID }}
+          SPOTIFY_CLIENT_SECRET: ${{ secrets.SPOTIFY_CLIENT_SECRET }}
+          SPOTIFY_REFRESH_TOKEN: ${{ secrets.SPOTIFY_REFRESH_TOKEN }}
+      - name: Commit if anything changed
+        if: ${{ !cancelled() }}
+        run: |
+          git add README.md assets/graph-dark.svg assets/graph-light.svg
+          git diff --cached --quiet && exit 0
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Daily update'
+          git push
