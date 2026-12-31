@@ -30,12 +30,41 @@
 <!-- Heading for the top 5. The list covers roughly the last 4 weeks. -->
 <p><b>Current Top 5</b></p>
 <!-- top5:start (rewritten daily by .github/workflows/daily.yml, don't edit by hand) -->
-<p>[top 5]</p>
+<details name="top5" open>
+<summary><b>Songs</b></summary>
+<ol>
+<li><a href="https://open.spotify.com/track/0w5DKGccxr2uWY3pFbVeUS">White Ceiling</a> · Parannoul</li>
+<li><a href="https://open.spotify.com/track/3kUWZiVYJ4YQOl0u7Y1Og8">カワキヲアメク</a> · 美波</li>
+<li><a href="https://open.spotify.com/track/1rN9QoVxw5U7TJkyaUR8C1">unravel</a> · TK from Ling tosite sigure</li>
+<li><a href="https://open.spotify.com/track/5oHRV3crb1PygfVoexvnBH">Maiden055</a> · Moe Transit Authority</li>
+<li><a href="https://open.spotify.com/track/5NfPjjpfNsodIepI8NpKKR">Kyouran Hey Kids!!</a> · THE ORAL CIGARETTES</li>
+</ol>
+</details>
+<details name="top5">
+<summary><b>Artists</b></summary>
+<ol>
+<li><a href="https://open.spotify.com/artist/0kGweFvHWUfh6oLnookVeO">Cameron Winter</a></li>
+<li><a href="https://open.spotify.com/artist/14d5KCX9nprUcxnKIShrr1">MASS OF THE FERMENTING DREGS</a></li>
+<li><a href="https://open.spotify.com/artist/3MekbRujJg5VZThubOlrkR">Ninajirachi</a></li>
+<li><a href="https://open.spotify.com/artist/0NE6MVtTFUuLSPWdwzqcNP">WillyRodriguezWasTaken</a></li>
+<li><a href="https://open.spotify.com/artist/7HfUJxeVTgrvhk0eWHFzV7">underscores</a></li>
+</ol>
+</details>
+<details name="top5">
+<summary><b>Albums</b></summary>
+<ol>
+<li><a href="https://open.spotify.com/album/5IyHtkKQvafw7bQYFnx4FO">To See the Next Part of the Dream</a> · Parannoul</li>
+<li><a href="https://open.spotify.com/album/1jLua47U6YKYY4GyktVbBb">Fantastic Magic</a> · TK from Ling tosite sigure</li>
+<li><a href="https://open.spotify.com/album/3L2po38uOcXO2tEFLTKixW">FIXION</a> · THE ORAL CIGARETTES</li>
+<li><a href="https://open.spotify.com/album/5vLZ3lKEpbRyjTIFPrdGwU">DSU</a> · Alex G</li>
+<li><a href="https://open.spotify.com/album/5FjFRlo7diqzHNpVz5wJCt">Live at Carnegie Hall</a> · Cameron Winter</li>
+</ol>
+</details>
 <!-- top5:end -->
 <p><b>Current Main Playlist:</b></p>
 <!-- playlist:start (rewritten daily, don't edit by hand) -->
 <p>
-<a href="https://open.spotify.com/playlist/5z3KzRfz3LZKy6RUKmjjsF"><img src="https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84c5af21f1cd56b00e48753c1a" width="72" align="middle" alt="chill XIX playlist cover"></a>
+<a href="https://open.spotify.com/playlist/5z3KzRfz3LZKy6RUKmjjsF"><img src="https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84c5af21f1cd56b00e48753c1a" width="72" align="middle" alt="chill XIX playlist cover"></a>
 &nbsp;<a href="https://open.spotify.com/playlist/5z3KzRfz3LZKy6RUKmjjsF"><b>chill XIX</b></a>
 </p>
 <!-- playlist:end -->
