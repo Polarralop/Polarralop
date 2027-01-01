@@ -44,10 +44,10 @@
 <summary><b>Artists</b></summary>
 <ol>
 <li><a href="https://open.spotify.com/artist/0kGweFvHWUfh6oLnookVeO">Cameron Winter</a></li>
-<li><a href="https://open.spotify.com/artist/14d5KCX9nprUcxnKIShrr1">MASS OF THE FERMENTING DREGS</a></li>
 <li><a href="https://open.spotify.com/artist/3MekbRujJg5VZThubOlrkR">Ninajirachi</a></li>
+<li><a href="https://open.spotify.com/artist/14d5KCX9nprUcxnKIShrr1">MASS OF THE FERMENTING DREGS</a></li>
 <li><a href="https://open.spotify.com/artist/0NE6MVtTFUuLSPWdwzqcNP">WillyRodriguezWasTaken</a></li>
-<li><a href="https://open.spotify.com/artist/7HfUJxeVTgrvhk0eWHFzV7">underscores</a></li>
+<li><a href="https://open.spotify.com/artist/6Vi5bk7nYj6s3Adq41SPm5">Moe Transit Authority</a></li>
 </ol>
 </details>
 <details name="top5">
@@ -56,8 +56,8 @@
 <li><a href="https://open.spotify.com/album/5IyHtkKQvafw7bQYFnx4FO">To See the Next Part of the Dream</a> · Parannoul</li>
 <li><a href="https://open.spotify.com/album/1jLua47U6YKYY4GyktVbBb">Fantastic Magic</a> · TK from Ling tosite sigure</li>
 <li><a href="https://open.spotify.com/album/3L2po38uOcXO2tEFLTKixW">FIXION</a> · THE ORAL CIGARETTES</li>
-<li><a href="https://open.spotify.com/album/5vLZ3lKEpbRyjTIFPrdGwU">DSU</a> · Alex G</li>
 <li><a href="https://open.spotify.com/album/5FjFRlo7diqzHNpVz5wJCt">Live at Carnegie Hall</a> · Cameron Winter</li>
+<li><a href="https://open.spotify.com/album/0Wibr4Xn7la0V69fnnujJw">Utamonogatari Special Edition (Original Soundtrack)</a> · 物語シリーズ</li>
 </ol>
 </details>
 <!-- top5:end -->
