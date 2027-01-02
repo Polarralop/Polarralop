@@ -45,9 +45,9 @@
 <ol>
 <li><a href="https://open.spotify.com/artist/0kGweFvHWUfh6oLnookVeO">Cameron Winter</a></li>
 <li><a href="https://open.spotify.com/artist/3MekbRujJg5VZThubOlrkR">Ninajirachi</a></li>
-<li><a href="https://open.spotify.com/artist/14d5KCX9nprUcxnKIShrr1">MASS OF THE FERMENTING DREGS</a></li>
 <li><a href="https://open.spotify.com/artist/0NE6MVtTFUuLSPWdwzqcNP">WillyRodriguezWasTaken</a></li>
 <li><a href="https://open.spotify.com/artist/6Vi5bk7nYj6s3Adq41SPm5">Moe Transit Authority</a></li>
+<li><a href="https://open.spotify.com/artist/7HfUJxeVTgrvhk0eWHFzV7">underscores</a></li>
 </ol>
 </details>
 <details name="top5">
